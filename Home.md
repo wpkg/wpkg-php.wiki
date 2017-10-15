@@ -13,7 +13,7 @@ Few tasks what still need realize.
     * [ ] settings.xml
 * [x] Multifiles (in folders) support
     * [x] hosts/
-        * [ ] Hosts from Active Directory
+        * [x] Hosts from Active Directory
     * [x] packages/
     * [x] profiles/
 * [ ] Importer
